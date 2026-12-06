@@ -26,6 +26,7 @@
 - [Самостоятельная работа 3](practical-works/practical-work-03/report.md)
 - [Самостоятельная работа 4](practical-works/practical-work-04/report.md)
 - [Самостоятельная работа 5](practical-works/practical-work-05/report.md)
+- [Самостоятельная работа 6](practical-works/practical-work-06/report.md)
 
 ## Структура
 
